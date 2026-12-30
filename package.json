@@ -27,11 +27,15 @@
   "devDependencies": {
     "@types/react": "^18.0.27",
     "@types/react-dom": "^18.0.10",
+    "sass": "^2.3.0",
     "typescript": "^4.9.3"
+  },
+  "resolutions": {
+    "source-map-js": "1.2.2"
   },
   "scripts": {
     "clean": "rm -rf dist",
-    "sass": "node-sass src/Table.scss src/Table.css",
-    "build": "npm run clean && tsc && npm run sass && cp package.json README.md src/Table.css ./dist"
+    "sass": "sass src/components/ResponsiveTable.scss src/components/ResponsiveTable.css",
+    "build": "npm run clean && tsc && npm run sass && cp package.json README.md src/components/ResponsiveTable.css ./dist"
   }
 }

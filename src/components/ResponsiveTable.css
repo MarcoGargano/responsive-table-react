@@ -77,15 +77,13 @@ table.rtr-table thead th {
   border-bottom: solid 2px #fff;
   border: solid 1px #fff;
   background-color: rgba(238, 238, 238, 0.5);
-  -webkit-backdrop-filter: blur(5px);
-          backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
   border-radius: 0.5rem;
 }
 @media screen and (max-width: 600px) {
   table.rtr-table thead tr {
     background-color: rgba(255, 255, 255, 0.5);
-    -webkit-backdrop-filter: blur(5px);
-            backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
     display: block;
   }
   table.rtr-table thead th {
@@ -153,15 +151,15 @@ table.rtr-table tbody tr:hover td {
   table.rtr-table tbody td:not(:first-child):after {
     content: none;
   }
+  table.rtr-table tbody tr.open td:first-child {
+    margin-bottom: 0.5rem;
+  }
   table.rtr-table tbody tr.open td {
     height: auto;
     overflow: visible;
     opacity: 1;
     color: white;
     background-color: var(--custom-color-table);
-  }
-  table.rtr-table tbody tr.open td:first-child {
-    margin-bottom: 0.5rem;
   }
   table.rtr-table tbody tr.open td:after {
     border-bottom: none;
@@ -176,3 +174,5 @@ table.rtr-table tbody tr:hover td {
     padding: 0.7rem 1rem 0.5rem;
   }
 }
+
+/*# sourceMappingURL=ResponsiveTable.css.map */
